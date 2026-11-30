@@ -93,7 +93,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .pg-hero .lead { color: var(--champagne); }
 .pg-hero__grade { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2rem, 5vw, 5rem); align-items: end; position: relative; z-index: 1; }
 .pg-hero__acoes { display: flex; flex-wrap: wrap; gap: .8rem 1rem; margin-top: 2rem; }
-.arco { border-radius: 999px 999px var(--raio) var(--raio); overflow: hidden; background: var(--tinta-2); position: relative; }
+.arco { border-radius: var(--raio); overflow: hidden; background: var(--tinta-2); position: relative; }
 .arco img { width: 100%; height: 100%; object-fit: cover; }
 .arco::after { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(216,166,90,.45); border-radius: inherit; pointer-events: none; }
 .pg-hero .arco { aspect-ratio: 3 / 4; max-height: 70vh; }
@@ -236,7 +236,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .produtos__aviso { grid-column: 1 / -1; background: #FFFCF6; border: 1px solid var(--linha); border-left: 3px solid var(--vinho); padding: 1.2rem 1.4rem; border-radius: var(--raio); }
 .produtos__aviso p { margin: 0; }
 .produto { display: flex; flex-direction: column; height: 100%; }
-.produto__arte { position: relative; aspect-ratio: 4 / 5; border-radius: 999px 999px var(--raio) var(--raio); background: linear-gradient(180deg, #F3E9D7, var(--linho)); overflow: hidden; display: grid; place-items: center; border: 0; padding: 0; cursor: pointer; width: 100%; }
+.produto__arte { position: relative; aspect-ratio: 4 / 5; border-radius: var(--raio); background: linear-gradient(180deg, #F3E9D7, var(--linho)); overflow: hidden; display: grid; place-items: center; border: 0; padding: 0; cursor: pointer; width: 100%; }
 .produto__arte::after { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(91,31,42,.28); border-radius: inherit; pointer-events: none; }
 .produto__arte img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
 .produto__arte svg { width: 58%; color: var(--vinho); transition: transform .6s; }
@@ -293,7 +293,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 .sacola-itens { list-style: none; margin: 0; padding: 0; }
 .sacola-item { display: grid; grid-template-columns: 76px 1fr; gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--linha); }
-.sacola-item__arte { width: 76px; height: 92px; border-radius: 999px 999px 2px 2px; background: var(--linho); display: grid; place-items: center; overflow: hidden; }
+.sacola-item__arte { width: 76px; height: 92px; border-radius: 2px; background: var(--linho); display: grid; place-items: center; overflow: hidden; }
 .sacola-item__arte svg { width: 60%; color: var(--vinho); }
 .sacola-item__arte img { width: 100%; height: 100%; object-fit: cover; }
 .sacola-item h4 { font: 400 1.35rem/1.2 var(--f-editorial); }
@@ -424,7 +424,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .ficha, .fichas > li:nth-child(even) .ficha { grid-template-columns: 1fr; }
   .fichas > li:nth-child(even) .ficha__foto { order: 0; }
   .ficha__foto { max-width: none; }
-  .ficha__foto .arco { aspect-ratio: 16 / 10; border-radius: 160px 160px var(--raio) var(--raio); }
+  .ficha__foto .arco { aspect-ratio: 16 / 10; }
   .anfitrias-hero__texto .rotulo { letter-spacing: .2em; }
   .ficha .contatos .botao { flex: 1 1 auto; }
   .ficha__pe { flex-direction: column; align-items: flex-start; }
