@@ -504,11 +504,25 @@ html:not(.js) .cortina__lado--dir { transform: translateX(46%); }
 .loja-chamada__rotulo { display: flex; align-items: center; gap: .8rem; margin: 0 0 1.2rem; font: 500 .9rem/1 var(--f-texto); letter-spacing: .28em; text-transform: uppercase; color: var(--vinho); }
 .loja-chamada__rotulo span { background: var(--vinho); color: var(--papel); padding: .4rem .8rem; border-radius: 999px; letter-spacing: .18em; font-size: .78rem; }
 .loja-chamada h2 { font: 400 clamp(2.2rem, 1.5rem + 2.6vw, 3.8rem)/1.05 var(--f-editorial); margin-bottom: 1.1rem; }
-.loja-chamada h2 em { color: var(--vinho); }
+.loja-chamada h2 em { color: var(--vinho); white-space: nowrap; }
 .loja-chamada p { color: #3a3531; max-width: 52ch; margin-bottom: 1.8rem; }
 .loja-chamada .botao { position: relative; z-index: 1; }
 .loja-chamada__cartao:hover .botao--vinho { background: var(--tinta); }
 @media (max-width: 760px) { .loja-chamada__cartao { grid-template-columns: 1fr; text-align: left; } .loja-chamada__arte { max-width: 150px; justify-self: start; } .parcerias__acoes { margin-top: -1rem; } }
+
+/* ---------- Loja no topo (01/12/2026) ---------- */
+.topo__loja { position: relative; overflow: hidden; flex: none; display: inline-flex; align-items: center; gap: .55rem; min-height: 48px; padding: 0 1.25rem 0 1.05rem; border-radius: 999px; background: var(--latao-claro); color: var(--tinta); font: 500 1rem/1 var(--f-texto); text-decoration: none; transition: background .35s, transform .35s; }
+.topo__loja svg { width: 21px; height: 21px; flex: none; }
+.topo__loja:hover, .topo__loja:focus-visible { background: var(--champagne); transform: translateY(-1px); }
+.topo__loja::after { content: ""; position: absolute; top: 0; bottom: 0; left: -70%; width: 45%; background: linear-gradient(100deg, transparent, rgba(255,250,235,.75), transparent); animation: loja-brilho 7s ease-in-out 2s infinite; pointer-events: none; }
+@keyframes loja-brilho { 0%, 82% { left: -70%; } 100% { left: 130%; } }
+@media (prefers-reduced-motion: reduce) { .topo__loja::after { animation: none; } }
+@media (max-width: 480px) { .topo__loja { min-height: 44px; padding: 0 .85rem 0 .7rem; gap: .4rem; font-size: .95rem; } }
+@media (min-width: 1081px) { .topo { gap: 1.4rem; } .menu { margin-left: auto; } }
+@media (max-width: 1080px) { .topo { gap: .6rem; } .topo > .marca { margin-right: auto; } }
+@media (max-width: 1280px) and (min-width: 1081px) { .menu { gap: 1.2rem; } .menu ul { gap: 1.1rem; } }
+@media (max-width: 400px) { .topo .menu-botao { padding: 0 .75rem; } .topo .marca { gap: .5rem; } .topo .marca__relogio { width: 34px; height: 34px; } .topo .marca__nome { font-size: 1.25rem; } }
+@media (max-width: 359px) { .menu-botao__texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 
 /* ==========================================================================
    Hero com as fundadoras (30/11/2026): as quatro diante da cortina dourada, em tela cheia, sem moldura e sem arco.

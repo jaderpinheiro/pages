@@ -447,6 +447,17 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
+/* ---------- Loja no topo (01/12/2026) ---------- */
+.topo__loja { position: relative; overflow: hidden; flex: none; display: inline-flex; align-items: center; gap: .55rem; min-height: 48px; padding: 0 1.25rem 0 1.05rem; border-radius: 999px; background: var(--latao-claro); color: var(--tinta); font: 500 1rem/1 var(--f-texto); text-decoration: none; transition: background .35s, transform .35s; }
+.topo__loja svg { width: 21px; height: 21px; flex: none; }
+.topo__loja:hover, .topo__loja:focus-visible { background: var(--champagne); transform: translateY(-1px); }
+.topo__loja::after { content: ""; position: absolute; top: 0; bottom: 0; left: -70%; width: 45%; background: linear-gradient(100deg, transparent, rgba(255,250,235,.75), transparent); animation: loja-brilho 7s ease-in-out 2s infinite; pointer-events: none; }
+@keyframes loja-brilho { 0%, 82% { left: -70%; } 100% { left: 130%; } }
+@media (prefers-reduced-motion: reduce) { .topo__loja::after { animation: none; } }
+@media (max-width: 480px) { .topo__loja { min-height: 44px; padding: 0 .85rem 0 .7rem; gap: .4rem; font-size: .95rem; } }
+@media (max-width: 400px) { .pg-topo .marca { gap: .5rem; } .pg-topo .marca__relogio { width: 28px; height: 28px; } .pg-topo .marca__nome { font-size: 1.15rem; } .pg-menu-botao { padding: 0 .7rem; } }
+@media (max-width: 359px) { .pg-menu-botao__texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+
 /* ---------- MOLDURA DAS CINCO (30/11/2026): filete deslocado atrás da foto + relógio às 5h pousado na linha. Nunca arco. ---------- */
 .arco { --passo: 16px; --selo: calc(var(--passo) * 2 - 2px); position: relative; overflow: visible; isolation: isolate; border-radius: 0; background: none; }
 .arco::before { content: ""; position: absolute; inset: 0; z-index: -1; background: none; border: 1px solid var(--filete, rgba(216,166,90,.8)); border-radius: 0; pointer-events: none; transform: translate(var(--passo), var(--passo)); transition: transform .8s cubic-bezier(.2,.7,.2,1); }
