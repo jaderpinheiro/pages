@@ -26,7 +26,7 @@ Fonte dos dados: Relatório de Portfólio Técnico da empresa, 20 de julho de 20
 
 ## Portfólio (12 contratos)
 Por ano de assinatura: 2021 (4 contratos) · 2022 (3) · 2023 (2) · 2024 (2).
-Por modal: ferroviário (6) · rodoviário (5) · outros (1). Ano de assinatura do contrato da Prefeitura de São Patrício não informado.
+Por modal: ferroviário (6) · rodoviário (5) · outros (1). Ano de assinatura do contrato da GO-460 (GOINFRA) não informado.
 - SCP 01/2021 — FCA — Projeto Básico da FIOL, Lote 09FB e 8FA, Barreiras/BA a Arraias/TO (100 km) — 210 dias
 - SCP 02/2021 — FCA — Projeto PETRA Pacote 4, Trem de Passageiros (Brasília a Valparaíso, Solução Barra Mansa, Trem Turístico Angra/RJ a Lídice/RJ) — 150 dias
 - SCP 03/2021 — GOINFRA — Supervisão da manutenção da malha rodoviária de Goiás, Lote 09 — 36 meses
@@ -38,10 +38,10 @@ Por modal: ferroviário (6) · rodoviário (5) · outros (1). Ano de assinatura 
 - Contrato 96/23 — GOINFRA — Projetos Executivos Lote 03 (líder) — 24 meses
 - Contrato 92/2024 — GOINFRA — Supervisão regional, Lote 02 (TJW líder, Consórcio TJW-CAVA) — 24 meses
 - Contrato 112/2024 — GOINFRA — Supervisão de obras, Lote 03, Plano de Obras 2023/2026 (TJW líder, Consórcio Supervisor GO) — 48 meses
-- Prefeitura de São Patrício — Contratação de empresa técnica para execução dos serviços especializados de supervisão de obras de implantação e restauração das rodovias sob jurisdição da Agência Goiana de Infraestrutura e Transportes (GOINFRA) no Estado de Goiás — Plano de Obras 2023/2026; GO-460, trecho Distrito de Diolândia (Itapuranga) a São Patrício, 12,94 km
+- GO-460 — GOINFRA — Contratação de empresa técnica para execução dos serviços especializados de supervisão de obras de implantação e restauração das rodovias sob jurisdição da Agência Goiana de Infraestrutura e Transportes (GOINFRA) no Estado de Goiás — Plano de Obras 2023/2026; GO-460, trecho Distrito de Diolândia (Itapuranga) a São Patrício, 12,94 km
 
 ## Clientes e parceiros
-- Clientes: Ferrovia Centro Atlântica S.A. (FCA), Bahia Mineração S.A. (BAMIN), Agência Goiana de Infraestrutura e Transportes (GOINFRA), Consórcio TT FIOL Lote 6F-A, SEINF/RR, Prefeitura de São Patrício
+- Clientes: Ferrovia Centro Atlântica S.A. (FCA), Bahia Mineração S.A. (BAMIN), Agência Goiana de Infraestrutura e Transportes (GOINFRA), Consórcio TT FIOL Lote 6F-A, SEINF/RR
 - Parcerias: CAVA, EULER, COEMA; parceira histórica ENEFER
 
 ## Onde atua
